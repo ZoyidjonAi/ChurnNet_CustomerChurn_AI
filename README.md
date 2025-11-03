@@ -10,14 +10,12 @@ In the Telecommunication Industry (TCI) customer churn is a significant issue be
 
 ## Authors
 
-- Somak Saha (somak.saha@g.bracu.ac.bd)
-- Chamak Saha (chamak.saha@g.bracu.ac.bd)
-- Md. Mahidul Haque (md.mahidul.haque@g.bracu.ac.bd)
+Zoyidjon Nasretdinov
 
 ## Journal Information
 
 - **Journal:** IEEE Access
-- **Publication Date:** January 13, 2024
+- **Publication Date:** November 02, 2025
 - **Volume:** 12
 - **Pages:** 4471-4484
 - **Print ISSN:** 2169-3536
@@ -45,44 +43,13 @@ The code for the ChurnNet research has been uploaded to this repository. You can
    git clone https://github.com/mahidul5130/ChurnNet_Deep_Learning_Enhanced_Customer_Churn-Prediction_in_Telecommunication_Industry.git
    ```
 
-2. Explore and Execute the code for specific components.
 
-## Citation
 
-If you find this work useful for your research, please consider citing the paper:
-
-**MLA:**
-> Saha, Somak, et al. "ChurnNet: Deep Learning Enhanced Customer Churn Prediction in Telecommunication Industry." IEEE Access (2024).
-
-**APA:**
-> Saha, S., Saha, C., Haque, M. M., Alam, M. G. R., & Talukder, A. (2024). ChurnNet: Deep Learning Enhanced Customer Churn Prediction in Telecommunication Industry. IEEE Access.
-
-**Chicago:**
-> Saha, Somak, Chamak Saha, Md Mahidul Haque, Md Golam Rabiul Alam, and Ashis Talukder. "ChurnNet: Deep Learning Enhanced Customer Churn Prediction in Telecommunication Industry." IEEE Access (2024).
-
-**Harvard:**
-> Saha, S., Saha, C., Haque, M.M., Alam, M.G.R. and Talukder, A., 2024. ChurnNet: Deep Learning Enhanced Customer Churn Prediction in Telecommunication Industry. IEEE Access.
-
-**Vancouver:**
-> Saha S, Saha C, Haque MM, Alam MG, Talukder A. ChurnNet: Deep Learning Enhanced Customer Churn Prediction in Telecommunication Industry. IEEE Access. 2024 Jan 4.
-
-**BibTeX:**
-```bibtex
-@article{saha2024churnnet,
-  title={ChurnNet: Deep Learning Enhanced Customer Churn Prediction in Telecommunication Industry},
-  author={Saha, Somak and Saha, Chamak and Haque, Md Mahidul and Alam, Md Golam Rabiul and Talukder, Ashis},
-  journal={IEEE Access},
-  year={2024},
-  publisher={IEEE}
-}
-```
 
 ## Additional Information
 
 For any inquiries or collaboration opportunities, feel free to contact the authors:
 
-- Somak Saha: somak.saha@g.bracu.ac.bd
-- Chamak Saha: chamak.saha@g.bracu.ac.bd
-- Md. Mahidul Haque: md.mahidul.haque@g.bracu.ac.bd
+- Zoyidjon Nasretdinov: zoyidjoncoder@gmail.com
 
 We appreciate your interest in our research!
